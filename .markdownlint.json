@@ -1,0 +1,15 @@
+{
+  "default": true,
+  "MD013": false,
+  "MD033": {
+    "allowed_elements": [
+      "p",
+      "a",
+      "img",
+      "i",
+      "br",
+      "div",
+      "span"
+    ]
+  }
+}

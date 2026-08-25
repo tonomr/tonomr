@@ -6,7 +6,7 @@
 
 ---
 
-### 💫 About Me
+## 💫 About Me
 
 I am a software developer passionate about building clean, efficient, and user-centric applications. I love solving complex problems, exploring new technologies, and contributing to open-source projects.
 
@@ -17,7 +17,7 @@ I am a software developer passionate about building clean, efficient, and user-c
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack & Tools
 
 Here are some of the languages, frameworks, and tools I enjoy working with:
 
@@ -30,7 +30,7 @@ Here are some of the languages, frameworks, and tools I enjoy working with:
 
 ---
 
-### 📊 GitHub Stats & Contributions
+## 📊 GitHub Stats & Contributions
 
 <p align="center">
   <a href="https://github.com/tonomr">
@@ -49,7 +49,7 @@ Here are some of the languages, frameworks, and tools I enjoy working with:
 
 ---
 
-### 📫 Connect with Me
+## 📫 Connect with Me
 
 Let's collaborate, share ideas, or just chat about tech!
 
